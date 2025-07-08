@@ -21,6 +21,4 @@ bench = false
 winapi-util = "0.1.3"
 
 [dev-dependencies]
-# TODO: Re-enable this once the MSRV is 1.43 or greater.
-# See: https://github.com/BurntSushi/termcolor/issues/35
-# doc-comment = "0.3"
+doc-comment = "0.3"
