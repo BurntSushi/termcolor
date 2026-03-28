@@ -28,7 +28,7 @@ work in parallel on a buffer without having to synchronize access to global
 resources such as the Windows console. Moreover, this design also prevents
 interleaving of buffer output.
 
-`Ansi` and `NoColor` both satisfy `WriteColor` for arbitrary implementors of
+`Ansi` and `NoColor` both satisfy `WriteColor` for arbitrary implementers of
 `io::Write`. These types are useful when you know exactly what you need. An
 analogous type for the Windows console is not provided since it cannot exist.
 
