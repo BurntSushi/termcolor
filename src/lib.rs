@@ -1822,7 +1822,7 @@ impl WriteColor for WindowsBuffer {
 }
 
 /// A color specification.
-#[derive(Clone, Debug, Eq, PartialEq)]
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct ColorSpec {
     fg_color: Option<Color>,
     bg_color: Option<Color>,
